@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Axiora Layered Reality Interface — a premium layered glassmorphic website prototype for Axiora Global Solutions." />
+    <title>Axiora Layered Reality Interface</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Axiora home">
+        <span class="brand-mark">A</span>
+        <span>
+          <strong>Axiora</strong>
+          <small>Global Solutions</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#services">Services</a>
+        <a class="nav-cta" href="#contact">Contact Us</a>
+      </nav>
+      <button class="mobile-menu" data-mobile-menu aria-label="Open menu">Menu</button>
+    </header>
+
+    <div class="mobile-panel" data-mobile-panel aria-hidden="true">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+
+    <main id="app"></main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Axiora Global Solutions</strong>
+        <p>Layered Reality Interface prototype. Built with real HTML sections, transparent depth, and scroll-driven experiences.</p>
+      </div>
+      <a href="#contact">Start a transformation conversation</a>
+    </footer>
+
+    <div class="detail-modal" data-modal aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" data-close-modal aria-label="Close details">×</button>
+        <p class="eyebrow" data-modal-kicker></p>
+        <h2 id="modal-title" data-modal-title></h2>
+        <p data-modal-copy></p>
+        <div class="modal-grid" data-modal-points></div>
+        <a class="primary-action" href="#contact" data-close-modal>Request a strategy call</a>
+      </article>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
